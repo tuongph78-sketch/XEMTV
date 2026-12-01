@@ -65,8 +65,6 @@ https://freem3u.xyz/api/live/play.m3u8?vid=179
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="onsportsplus" group-title="VTVcab",ON Sports+ (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
-#EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://i.imgur.com/BGF2I58.png",ON Golf (1080p)
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 #EXTINF:-1 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://freem3u.xyz/api/live/play.m3u8?vid=185
