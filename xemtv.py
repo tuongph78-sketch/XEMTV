@@ -26,7 +26,7 @@ SOURCES: Final[list[str]] = [
 # Cấu hình tải kênh từ bit.ly/aceball111, đổi acestream:// sang http:// và ghép vào file đầu ra
 ENABLE_MERGE_ACEBALL_PLAYLIST: Final[bool] = True
 ACEBALL_PLAYLIST_URL: Final[str] = "https://bit.ly/aceball111"
-ACE_HTTP_STREAM_BASE: Final[str] = "http://192.168.1.60:6878/ace/getstream"
+ACE_HTTP_STREAM_BASE: Final[str] = "http://192.168.1.30:6878/ace/getstream"
 CONVERT_ACESTREAM_TO_HTTP: Final[bool] = True
 DEDUP_MERGED_ACEBALL_BY_URL: Final[bool] = True
 BITLY_ALLOW_REDIRECTS: Final[bool] = True
