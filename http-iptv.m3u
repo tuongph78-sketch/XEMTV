@@ -134,8 +134,6 @@ https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-id="htvcphunu" group-title="HTV" tvg-logo="https://i.imgur.com/FxzpvHI.png",HTVC Women (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htvcphunu/index.m3u8
-#EXTINF:-1 tvg-id="htvthethao" group-title="HTV" tvg-logo="https://i.imgur.com/ikaiET3.png",HTV Sports (1080i)
-https://vmttv.dpdns.org/tv360?id=htv-the-thao
 #EXTINF:-1 tvg-id="htvthethao" group-title="HTV" tvg-logo="https://i.imgur.com/ikaiET3.png",HTV Sports (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htvthethao/index.m3u8
@@ -243,12 +241,6 @@ https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-www.bluestacks.com/bs-images/6afe0936c9d1e5e57d9fb72490019092.png",✍ Kham Pha 8/12--9/12
 http://192.168.1.30:6878/ace/getstream?id=01ca28470d6b820ed715f83e0621be9b8586e8d2
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bt-sport-2-100.png",18h00 U19 Barcelona---Man City 1 BT SPORT 2 FHD
-http://192.168.1.30:6878/ace/getstream?id=d63d8a57cf471394bfa9f619bbd68b01ae27a801
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/movistar-liga-de-campeones.png",18h00 U19 Barcelona---Man City 2 M LC FHD
-http://192.168.1.30:6878/ace/getstream?id=e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-5-plus-1026.png",18h00 U19 Barcelona---Man City 3 SPORT 5+ IL FHD
-http://192.168.1.30:6878/ace/getstream?id=020dd0e3c99c04b9ec60ffcb9fb83ad1849b35eb
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-moviestar-liga-de-campeones-2-1460.png",20h00 U19 Napoli---Club Brugge 1 M LC 2 FHD
 http://192.168.1.30:6878/ace/getstream?id=338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1 group-title="LIVE" tvg-id="DAZN 1 HD" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-1-deutschland-2703.png",22h00 U19 Bayern Munich---Slavia Prague 1 DAZN 1 DE FHD
@@ -271,6 +263,10 @@ http://192.168.1.30:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7f
 http://192.168.1.30:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bt-sport-espn-98.png",0h45 Villarreal---Sabah 1 BT SPORT 4 FHD
 http://192.168.1.30:6878/ace/getstream?id=fc5089d8e1519872fdf951779ccbca913acc9bce
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/movistar-liga-de-campeones.png",3h00 Barcelona---Man City 3 M LC FHD
+http://192.168.1.30:6878/ace/getstream?id=e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bt-sport-2-100.png",3h00 Man Utd---RB Leipzig 1 BT SPORT 2 FHD
+http://192.168.1.30:6878/ace/getstream?id=d63d8a57cf471394bfa9f619bbd68b01ae27a801
 #EXTINF:-1 group-title="LIVE" tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-movistar-liga-de-campeones-5-1550.png",3h00 Man Utd---RB Leipzig 4 M LC 5 FHD
 http://192.168.1.30:6878/ace/getstream?id=42464375d3070ef1cbba2e7b2106bf8c80037076
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bt-sport-1-97.png",3h00 Aston Villa---PSG 1 BT SPORT 1 FHD
@@ -311,6 +307,8 @@ http://192.168.1.30:6878/ace/getstream?id=91d55b166a56acf8604f114be8c4e4a01b255a
 http://192.168.1.30:6878/ace/getstream?id=440265fecde5d316e06fea019775208cf4c3feec
 #EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-5-1025.png" group-title="SPORTS",SPORT 5 IL FHD
 http://192.168.1.30:6878/ace/getstream?id=df6a549d5defc547f34eb52c114ff08d8332fe13
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-5-plus-1026.png" group-title="SPORTS",SPORT 5+ IL FHD
+http://192.168.1.30:6878/ace/getstream?id=020dd0e3c99c04b9ec60ffcb9fb83ad1849b35eb
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sport-austria-165.png" group-title="SPORTS",SKY SPORT AUSTRIA 1 FHD
 http://192.168.1.30:6878/ace/getstream?id=eec3f8107e008cec3679f76e078deeefd1348a3e
 #EXTINF:-1 tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sky-sport-f1-de-2541.png" group-title="SPORTS",SKY SPORT F1 DE FHD
