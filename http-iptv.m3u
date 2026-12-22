@@ -31,9 +31,6 @@ https://dethich.pw/vtv4/index.m3u8
 #EXTINF:-1 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://i.postimg.cc/8jGLm7cp/VTV4.png",VTV4 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
-#EXTINF:-1 tvg-id="vtv5hd" group-title="VTV" tvg-logo="https://i.postimg.cc/xJ8m2Xxt/VTV5.png" tv-logo="https://i.postimg.cc/xJ8m2Xxt/VTV5.png",VTV5 HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=110
 #EXTINF:-1 tvg-id="vtv5hd" group-title="VTV" tvg-logo="https://i.postimg.cc/xJ8m2Xxt/VTV5.png",VTV5 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/vtv5/index.m3u8
@@ -76,112 +73,34 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
 #EXTINF:-1 tvg-id="vtv10hd" group-title="VTV" tvg-logo="https://i.postimg.cc/tnH9zfxF/VTV10.png",VTV10 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/vtv10/index.m3u8
-#EXTINF:-1 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://i.imgur.com/nqwVkmM.png" tv-logo="https://i.imgur.com/nqwVkmM.png",ON O2TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=136
-#EXTINF:-1 tvg-id="onkids" group-title="VTVcab" tvg-logo="https://i.imgur.com/Y2SzhHG.png",ON Kids (720p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=179
 #EXTINF:-1 tvg-id="onsports" group-title="VTVcab",ON Sports HD (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="onsportsplus" group-title="VTVcab",ON Sports+ (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
 #EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://i.imgur.com/BGF2I58.png",ON Golf (1080p)
 https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
-#EXTINF:-1 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=185
-#EXTINF:-1 tvg-id="onviedramas" group-title="VTVcab" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie Dramas (1080i)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=177
 #EXTINF:-1 tvg-id="onviedramas" group-title="VTVcab" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie Dramas (1080p)
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="VTVcab" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giai Tri (1080i)
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
-#EXTINF:-1 tvg-id="onviegiaitri" group-title="VTVcab" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giai Tri (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=180
-#EXTINF:-1 tvg-id="onbibi" group-title="VTVcab" tvg-logo="https://i.imgur.com/YFmPo7l.png" tv-logo="https://i.imgur.com/YFmPo7l.png",ON BiBi
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=178
-#EXTINF:-1 tvg-id="oncine" group-title="VTVcab" tvg-logo="https://i.imgur.com/6f9ngwY.png",ON Cine
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=176
-#EXTINF:-1 tvg-id="oncine" group-title="VTVcab" tvg-logo="https://i.imgur.com/6f9ngwY.png" tv-logo="https://i.imgur.com/6f9ngwY.png",ON Cine
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=176
-#EXTINF:-1 tvg-id="onechannel" group-title="VTVcab" tvg-logo="https://i.imgur.com/87JEXEQ.png" tv-logo="https://i.imgur.com/87JEXEQ.png",ON E Channel
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=182
-#EXTINF:-1 tvg-id="oninfotv" group-title="VTVcab" tvg-logo="https://i.imgur.com/jp57P0v.png" tv-logo="https://i.imgur.com/jp57P0v.png",ON Info TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=189
-#EXTINF:-1 tvg-id="onkids" group-title="VTVcab" tvg-logo="https://i.imgur.com/Y2SzhHG.png" tv-logo="https://i.imgur.com/Y2SzhHG.png",ON KIDS
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=179
-#EXTINF:-1 tvg-id="onlife" group-title="VTVcab" tvg-logo="https://i.imgur.com/2xT5HFx.png" tv-logo="https://i.imgur.com/2xT5HFx.png",On Life
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=188
-#EXTINF:-1 tvg-id="onmovies" group-title="VTVcab" tvg-logo="https://i.imgur.com/765Y3jw.png" tv-logo="https://i.imgur.com/765Y3jw.png",ON Movies
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=181
-#EXTINF:-1 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://i.imgur.com/45BXPY3.png" tv-logo="https://i.imgur.com/45BXPY3.png",ON Music
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=185
-#EXTINF:-1 tvg-id="onphimviet" group-title="VTVcab" tvg-logo="https://i.imgur.com/MPNlpzb.png" tv-logo="https://i.imgur.com/MPNlpzb.png",ON Phim Việt
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=175
-#EXTINF:-1 tvg-id="onstyle" group-title="VTVcab" tvg-logo="https://i.imgur.com/DgacoQ1.png" tv-logo="https://i.imgur.com/DgacoQ1.png",ON Style TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=184
-#EXTINF:-1 tvg-id="ontrendingtv" group-title="VTVcab" tvg-logo="https://i.imgur.com/hHYzxmS.png" tv-logo="https://i.imgur.com/hHYzxmS.png",ON Trending TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=186
-#EXTINF:-1 tvg-id="onvfamily" group-title="VTVcab" tvg-logo="https://i.imgur.com/R82M53x.png" tv-logo="https://i.imgur.com/R82M53x.png",ON VFamily
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=187
-#EXTINF:-1 tvg-id="onviegiaitri" group-title="VTVcab" group-logo="https://i.imgur.com/eqZMYx0.png" tvg-logo="https://i.imgur.com/7GSKm46.png" tv-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giải Trí
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=180
-#EXTINF:-1 tvg-id="htv1" group-title="HTV" tvg-logo="https://i.imgur.com/KEMSBD3.png",HTV1 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1 tvg-id="htv1" group-title="HTV" tvg-logo="https://i.imgur.com/KEMSBD3.png",HTV1 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htv1/index.m3u8
-#EXTINF:-1 tvg-id="htv2" group-title="HTV" tvg-logo="https://i.imgur.com/2npoF3Q.png",HTV2 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=191
 #EXTINF:-1 tvg-id="htv2" group-title="HTV" tvg-logo="https://i.imgur.com/2npoF3Q.png",HTV2 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htv2/index.m3u8
-#EXTINF:-1 tvg-id="htv3" group-title="HTV" tvg-logo="https://i.imgur.com/TCoIsVF.png",HTV3 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=192
 #EXTINF:-1 tvg-id="htv3" group-title="HTV" tvg-logo="https://i.imgur.com/TCoIsVF.png",HTV3 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htv3/index.m3u8
-#EXTINF:-1 tvg-id="htv4" group-title="HTV" tvg-logo="https://i.imgur.com/BcCA0x2.png",HTV4 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=9
 #EXTINF:-1 tvg-id="htv4" group-title="HTV" tvg-logo="https://i.imgur.com/BcCA0x2.png",HTV4 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htv4/index.m3u8
-#EXTINF:-1 tvg-id="htv5" group-title="HTV" tvg-logo="https://i.imgur.com/EI0mJRf.png",HTV5 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=151
-#EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV7 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=193
 #EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV7 (1080p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV7 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htv7/index.m3u8
-#EXTINF:-1 tvg-id="htv9hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV9 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=194
 #EXTINF:-1 tvg-id="htv9hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV9 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htv9/index.m3u8
@@ -200,30 +119,9 @@ https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 tvg-id="htvthethao" group-title="HTV" tvg-logo="https://i.imgur.com/ikaiET3.png",HTV Sports (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dethich.pw/htvthethao/index.m3u8
-#EXTINF:-1 tvg-id="htvcplus" group-title="HTV",HTVC Plus (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=132
-#EXTINF:-1 tvg-id="htvcpurevietnamese" group-title="HTV",HTVC Pure Vietnamese (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=13
-#EXTINF:-1 tvg-id="htvctravelandlife" group-title="HTV",HTVC Travel and Life (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://freem3u.xyz/api/live/play.m3u8?vid=133
-#EXTINF:-1 tvg-id="htvcgiadinh" group-title="HTV" tvg-logo="https://i.imgur.com/Al6xJme.png" tv-logo="https://i.imgur.com/Al6xJme.png",HTVC GIA ĐÌNH HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=11
-#EXTINF:-1 tvg-id="htvcphim" group-title="HTV" tvg-logo="https://i.imgur.com/P0wqvmu.png" tv-logo="https://i.imgur.com/P0wqvmu.png",HTVC PHIM HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=15
-#EXTINF:-1 tvg-id="htvcphunu" group-title="HTV" tvg-logo="https://i.imgur.com/FxzpvHI.png" tv-logo="https://i.imgur.com/FxzpvHI.png",HTVC PHỤ NỮ HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=12
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://i.imgur.com/iMDjKF9.png",SCTV2 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
-#EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" group-logo="https://i.imgur.com/b4yTXUS.png" tvg-logo="https://i.imgur.com/iMDjKF9.png" tv-logo="https://i.imgur.com/iMDjKF9.png",SCTV2 - todayTV HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=201
 #EXTINF:-1 tvg-id="sctv3hd" group-title="SCTV",SCTV3 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8
@@ -233,9 +131,6 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
 #EXTINF:-1 tvg-id="sctv6hd" group-title="SCTV" tvg-logo="https://i.imgur.com/tdozyTU.png",SCTV6 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
-#EXTINF:-1 tvg-id="sctv6hd" group-title="SCTV" group-logo="https://i.imgur.com/tdozyTU.png" tvg-logo="https://i.postimg.cc/PqcqqxhT/FIM360-logo.webp" tv-logo="https://i.postimg.cc/PqcqqxhT/FIM360-logo.webp",SCTV6 - FIM 360 HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?id=232
 #EXTINF:-1 tvg-id="sctv7hd" group-title="SCTV",SCTV7 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
@@ -296,6 +191,9 @@ http://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8
 #EXTINF:-1 tvg-id="bacninh" group-title="Địa Phương" tvg-logo="https://i.postimg.cc/BjpqCL1S/BNTV.png" tv-logo="https://i.postimg.cc/BjpqCL1S/BNTV.png",BTV - TH TP. BẮC NINH HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8
+#EXTINF:-1 tvg-id="bacninhradio" group-title="Địa Phương" group-logo="https://i.imgur.com/IPNh4tM.png" tvg-logo="https://i.postimg.cc/BjpqCL1S/BNTV.png" tv-logo="https://i.postimg.cc/BjpqCL1S/BNTV.png",BTV Radio - PT TP. BẮC NINH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.mediatech.vn/live/285acd5e43b501e4c21b0af4e55810625c8/chunklist.m3u8
 #EXTINF:-1 tvg-id="haiphong3" group-title="Địa Phương" tvg-logo="https://i.imgur.com/FEvJhRf.png" tv-logo="https://i.imgur.com/FEvJhRf.png",THP3 - TH TP. HẢI PHÒNG 3 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8
@@ -409,73 +307,44 @@ https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
 #EXTINF:-1 tvg-id="cantho1" group-title="Địa Phương",Cần Thơ TV1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live.canthotv.vn/live/tv/chunklist.m3u8
+#EXTINF:-1 tvg-id="cantho3" group-title="Địa Phương",Cần Thơ TV3 (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="camau" group-title="Địa Phương" tvg-logo="https://i.imgur.com/ZKV1ok2.png",Cà Mau TV (720p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-www.bluestacks.com/bs-images/6afe0936c9d1e5e57d9fb72490019092.png",✍ Kham Pha 21/12--22/12
+#EXTINF:-1 tvg-logo="https://cdn-www.bluestacks.com/bs-images/6afe0936c9d1e5e57d9fb72490019092.png",✍ Kham Pha 22/12--23/12
 http://192.168.1.30:6878/ace/getstream?id=01ca28470d6b820ed715f83e0621be9b8586e8d2
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-trt-spor-645.png",21h00 Mardin 1969---Pendikspor 1 TRT SPOR FHD
-http://192.168.1.30:6878/ace/getstream?id=6c5e9bcc44d40423acfa5870a173c98213754af7
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-tu-bein-sports-2-641.png",21h00 Mardin 1969---Pendikspor 2 BEIN 2 TR FHD
-http://192.168.1.30:6878/ace/getstream?id=48bee10b883f17c7186d60f1e8022dca0ba41a05
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png",21h45 Al Riyadh---Al Hilal 0 PIMPLETV 1 FHD 50FPS
-http://192.168.1.30:6878/ace/getstream?id=8442b5c7c99e5af57c2c40c1e28153072968988a
-#EXTINF:-1 group-title="LIVE" tvg-id="DAZN 1 HD" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-1-deutschland-2703.png",21h45 Al Riyadh---Al Hilal 1 DAZN 1 DE FHD
-http://192.168.1.30:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-us-fox-sports-2-61.png",21h45 Al Riyadh---Al Hilal 2 FOX SPORT 2 US HD
-http://192.168.1.30:6878/ace/getstream?id=cba8d369eac629b577750edb90370cd1c5fb03b7
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/movistar-liga-de-campeones.png",21h45 Al Riyadh---Al Hilal 3 M LC FHD
-http://192.168.1.30:6878/ace/getstream?id=e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ht-spor.png",21h45 Al Riyadh---Al Hilal 4 HT SPOR FHD
-http://192.168.1.30:6878/ace/getstream?id=dca707f147a718f07b34b943d160e95e86c60f99
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-1-russia.png",0h00 Trabzonspor---Kocaelispor 1 MATCH 1 FHD
-http://192.168.1.30:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-tu-bein-sports-1-640.png",0h00 Trabzonspor---Kocaelispor 2 BEIN 1 TR FHD
-http://192.168.1.30:6878/ace/getstream?id=118416583faa3fb4f03800173429b6b844b43a52
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-3-russia.png",1h45 Rio Ave---Benfica 1 MATCH 3 FHD
-http://192.168.1.30:6878/ace/getstream?id=b6baa046075d82da300fc1b16de96067a8b9540e
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://net4me.info/wp-content/uploads/2020/07/elevensports1_4k_1-632x221-1.png",1h45 Rio Ave---Benfica 2 ELEVEN 1 4K
-http://192.168.1.30:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-eleven-sport-1-631.png",1h45 Rio Ave---Benfica 3 ELEVEN 1 FHD
-http://192.168.1.30:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
-#EXTINF:-1 group-title="LIVE" tvg-id="" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ziggo-sport-voetbal.png",1h45 Rio Ave---Benfica 4 ZIGGO SPORT 2 FHD
-http://192.168.1.30:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-tu-bein-sports-4-704.png",1h45 Rio Ave---Benfica 5 BEIN 4 TR FHD
-http://192.168.1.30:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fr-bein-sports-1-400.png",1h45 Rio Ave---Benfica 6 BEIN 1 FR FHD
-http://192.168.1.30:6878/ace/getstream?id=bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-premier-league-90.png",3h00 CHELSEA---ASTON VILLA 1 SKY PL FHD
-http://192.168.1.30:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-main-event-663.png",3h00 CHELSEA---ASTON VILLA 2 SKY ME FHD
-http://192.168.1.30:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-portugal.png",3h00 CHELSEA---ASTON VILLA 3 ELEVEN 1 PT FHD
-http://192.168.1.30:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-1-es-2510.png",3h00 CHELSEA---ASTON VILLA 4 DAZN 1 ES FHD
-http://192.168.1.30:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png",3h00 CHELSEA---ASTON VILLA 5 PIMPLETV 3 FHD 50FPS
-http://192.168.1.30:6878/ace/getstream?id=350b2044f1c9e87e18d8fbda1bcc456c22cf9296
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-tu-bein-sports-3-642.png",3h00 CHELSEA---ASTON VILLA 6 BEIN 3 TR FHD
-http://192.168.1.30:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-il-sport-1-1021.png",3h00 CHELSEA---ASTON VILLA 7 SPORT 1 IL FHD
-http://192.168.1.30:6878/ace/getstream?id=188ae96292ab09ddffa1adf649606cadc77a1c76
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-il-sport-2-1022.png",3h00 CHELSEA---ASTON VILLA 8 SPORT 2 IL FHD
-http://192.168.1.30:6878/ace/getstream?id=91d55b166a56acf8604f114be8c4e4a01b255a9f
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-2-russia.png",3h00 Athletic Club---Real Betis 1 MATCH 2 FHD
-http://192.168.1.30:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-2-portugal.png",3h00 Athletic Club---Real Betis 2 ELEVEN 2 PT FHD
-http://192.168.1.30:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-pl-canal-sport-555.png",3h00 Athletic Club---Real Betis 3 CANAL+ SPORT FHD
-http://192.168.1.30:6878/ace/getstream?id=cc7b8c39f70aa342248d02c8ab55bafdb4116ed7
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-premier-sports-95.png",3h00 Athletic Club---Real Betis 4 PREMIER SPORT 1 FHD
-http://192.168.1.30:6878/ace/getstream?id=75a56863b6fe0407ad4305b4d7ee5643c3923565
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ziggo-sport-select-netherlands.png",3h00 Athletic Club---Real Betis 6 ZIGGO SPORT FHD
-http://192.168.1.30:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-dazn-laliga-2784.png",3h00 Athletic Club---Real Betis 7 DAZN LALIGA FHD
-http://192.168.1.30:6878/ace/getstream?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",3h45 Famalicão---Porto 4 SPORTDIGITAL FHD
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",18h30 Konyaspor---Ümranıyespor 1 SPORTDIGITAL FHD
 http://192.168.1.30:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",18h30 Konyaspor---Ümranıyespor 2 A SPOR FHD
+http://192.168.1.30:6878/ace/getstream?id=b2de6896bde31180ac213fce395c437fa3b2a892
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-game-russia.png",3h00 Inter Milan---Lazio 1 MATCH TV FHD
+http://192.168.1.30:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-1-russia.png",3h00 Inter Milan---Lazio 2 MATCH 1 FHD
+http://192.168.1.30:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/polsat-sport.png",3h00 Inter Milan---Lazio 3 POLSAT SPORT 1 FHD
+http://192.168.1.30:6878/ace/getstream?id=92b6ba09dae4bbb8a67a405125d08ca8d15380ee
+#EXTINF:-1 group-title="LIVE" tvg-id="DAZN 1 HD" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-1-deutschland-2703.png",3h00 Inter Milan---Lazio 4 DAZN 1 DE FHD
+http://192.168.1.30:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ziggo-sport-select-netherlands.png",3h00 Inter Milan---Lazio 5 ZIGGO SPORT FHD
+http://192.168.1.30:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-dazn-1-es-2510.png",3h00 Inter Milan---Lazio 6 DAZN 1 ES FHD
+http://192.168.1.30:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-3-russia.png",3h45 Sporting CP---Estoril 1 MATCH 3 FHD
+http://192.168.1.30:6878/ace/getstream?id=b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://net4me.info/wp-content/uploads/2020/07/elevensports1_4k_1-632x221-1.png",3h45 Sporting CP---Estoril 2 ELEVEN 1 4K
+http://192.168.1.30:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-eleven-sport-1-631.png",3h45 Sporting CP---Estoril 4 ELEVEN 1 FHD
+http://192.168.1.30:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-4-1024.png",3h45 Sporting CP---Estoril 5 SPORT 4 IL FHD
+http://192.168.1.30:6878/ace/getstream?id=440265fecde5d316e06fea019775208cf4c3feec
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-football-91.png" group-title="SPORTS",SKY SPORT FOOTBALL FHD
 http://192.168.1.30:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-main-event-663.png" group-title="SPORTS",SKY SPORT MAIN EVENT FHD
+http://192.168.1.30:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-premier-league-90.png" group-title="SPORTS",SKY SPORT PREMIER LEAGUE FHD
+http://192.168.1.30:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 tvg-id="BT Sport 1" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bt-sport-1-97.png" group-title="SPORTS",BT SPORT 1 UK FHD
 http://192.168.1.30:6878/ace/getstream?id=efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
 #EXTINF:-1 tvg-id="BT Sport 2" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bt-sport-2-100.png" group-title="SPORTS",BT SPORT 2 UK FHD
@@ -490,14 +359,16 @@ http://192.168.1.30:6878/ace/getstream?id=4b4907de51ec11087d4bed5876f2a0c68264f4
 http://192.168.1.30:6878/ace/getstream?id=664eb5fe460b96941aed633959a845b185cd8394
 #EXTINF:-1 tvg-id="" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-us-fox-sports-1-60.png" group-title="SPORTS",FOX SPORTS 1 US
 http://192.168.1.30:6878/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
+#EXTINF:-1 tvg-id="" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-us-fox-sports-2-61.png" group-title="SPORTS",FOX SPORTS 2 US
+http://192.168.1.30:6878/ace/getstream?id=cba8d369eac629b577750edb90370cd1c5fb03b7
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-premier-sports-95.png",PREMIER SPORT 1 UK FHD
+http://192.168.1.30:6878/ace/getstream?id=75a56863b6fe0407ad4305b4d7ee5643c3923565
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-premier-sports-2-1442.png",PREMIER SPORT 2 UK FHD
 http://192.168.1.30:6878/ace/getstream?id=4903ca695edb64bc72ae29eb85a5333ba0139537
 #EXTINF:-1 tvg-id="" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sky-sports-arena-92.png" group-title="SPORTS",SKY SPORT ARENA FHD
 http://192.168.1.30:6878/ace/getstream?id=d317a003e8047da2c36a2a2bb2289578c9a3b79c
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.pngkey.com/png/detail/921-9211380_sky-sports-cricket-sky-sports-main-event-logo.png" group-title="SPORTS",SKY SPORT CRICKET FHD
 http://192.168.1.30:6878/ace/getstream?id=6d95e4b0893e155cc674b84e0763150c445d3ddd
-#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/polsat-sport.png" group-title="SPORTS",POLSAT SPORT 1 FHD
-http://192.168.1.30:6878/ace/getstream?id=92b6ba09dae4bbb8a67a405125d08ca8d15380ee
 #EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/polsat-sport-extra.png" group-title="SPORTS",POLSAT SPORT 2 FHD
 http://192.168.1.30:6878/ace/getstream?id=ef2cf11fc83f4f15a33c9a514a7afd2bce73122f
 #EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/polsat-sport-premium-1.png" group-title="SPORTS",POLSAT SPORT PREMIUM 1 PL FHD
@@ -506,8 +377,14 @@ http://192.168.1.30:6878/ace/getstream?id=4ce55db7e578ff52a6e526cf610e477464b8a9
 http://192.168.1.30:6878/ace/getstream?id=3147c586346aee00c005d1caa55204d38678c95f
 #EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/tvp-sport.png" group-title="SPORTS",TVP SPORT PL FHD
 http://192.168.1.30:6878/ace/getstream?id=d6f0a6377c31f68b1c1c071e0a8f9f105a455867
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ziggo-sport-voetbal.png" group-title="SPORTS",ZIGGO SPORT 2 HD
+http://192.168.1.30:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
 #EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-ziggo-golf-287.png" group-title="SPORTS",ZIGGO SPORT 6 HD
 http://192.168.1.30:6878/ace/getstream?id=9231f38e71a85ad24b4c11a5e360992e30c916ed
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-portugal.png" group-title="SPORTS",ELEVEN SPORT 1 PT FHD
+http://192.168.1.30:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-2-portugal.png" group-title="SPORTS",ELEVEN SPORT 2 PT FHD
+http://192.168.1.30:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-3-portugal.png" group-title="SPORTS",ELEVEN SPORT 3 PT FHD
 http://192.168.1.30:6878/ace/getstream?id=dae7d1251f069516cc0a9c8f15f6639d2a17df1e
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-4-portugal.png" group-title="SPORTS",ELEVEN SPORT 4 PT FHD
@@ -516,8 +393,8 @@ http://192.168.1.30:6878/ace/getstream?id=0f32c0131a2d9444996410801f4e18b04384db
 http://192.168.1.30:6878/ace/getstream?id=4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-6-portugal.png" group-title="SPORTS",ELEVEN SPORT 6 PT FHD
 http://192.168.1.30:6878/ace/getstream?id=50b6d2b5fd59fefb9f4fd2176994d418f2b94a80
-#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-game-russia.png" group-title="SPORTS",MATCH TV FHD
-http://192.168.1.30:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-2-russia.png" group-title="SPORTS",MATCH FOOTBALL 2 FHD
+http://192.168.1.30:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 tvg-logo="https://ntvplus.tv/files/image/01/17/32/i2o.png" group-title="SPORTS",MATCH GAME FHD
 http://192.168.1.30:6878/ace/getstream?id=762e1d11f7d07029f316c6f61b8ef73289c6673c
 #EXTINF:-1 tvg-logo="https://img.sport-tv-guide.live/images/tv-station-match-premier-1492.png" group-title="SPORTS",MATCH PREMIER FHD
@@ -558,6 +435,8 @@ http://192.168.1.30:6878/ace/getstream?id=b8eb9c9868d487402569bba2d97a8af113d033
 http://192.168.1.30:6878/ace/getstream?id=571ce113b9d600a145766443d7417eccab2e1846
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-movistar-laliga-4-1838.png" group-title="SPORTS",M LALIGA 4 FHD
 http://192.168.1.30:6878/ace/getstream?id=22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-moviestar-liga-de-campeones-1459.png" group-title="SPORTS",M LIGA DE CAMPEONES FHD
+http://192.168.1.30:6878/ace/getstream?id=e572a5178ff72eed7d1d751a18b4b3419699f370
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-moviestar-liga-de-campeones-2-1460.png" group-title="SPORTS",M LIGA DE CAMPEONES 2 FHD
 http://192.168.1.30:6878/ace/getstream?id=338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-movistar-liga-de-campeones-3-1548.png" group-title="SPORTS",M LIGA DE CAMPEONES 3 FHD
@@ -592,6 +471,10 @@ http://192.168.1.30:6878/ace/getstream?id=b73da828421018c98905ed05934b77ea35aa1b
 http://192.168.1.30:6878/ace/getstream?id=49b734a5a3365674480089264be00ae28fabb640
 #EXTINF:-1 tvg-logo="https://img.sport-tv-guide.live/images/tv-station-fightbox-578.png" group-title="SPORTS",FIGHTBOX PL FHD
 http://192.168.1.30:6878/ace/getstream?id=d9e5e213121f3ea7fbcb216b48c306cd935b017a
+#EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-tu-bein-sports-3-642.png" group-title="SPORTS",BEIN SPORTS 3 TU FHD
+http://192.168.1.30:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fr-bein-sports-1-400.png" group-title="SPORTS",BEIN SPORTS 1 FR FHD
+http://192.168.1.30:6878/ace/getstream?id=bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fr-bein-sports-2-401.png" group-title="SPORTS",BEIN SPORTS 2 FR FHD
 http://192.168.1.30:6878/ace/getstream?id=edb507e38394d614c9ff55805c9d354ae13210bc
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fr-bein-sports-3-402.png" group-title="SPORTS",BEIN SPORTS 3 FR FHD
@@ -616,6 +499,8 @@ http://192.168.1.30:6878/ace/getstream?id=e61b6538df35e5016635dfa2b3073f5b82ee4c
 http://192.168.1.30:6878/ace/getstream?id=d4acffe8f08b7728d3b489ab5ca37398a5636689
 #EXTINF:-1 tvg-logo="https://vectorseek.com/wp-content/uploads/2022/03/Movistar-Golf-Logo-Vector.jpg" group-title="SPORTS",MOVISTAR GOLF FHD
 http://192.168.1.30:6878/ace/getstream?id=872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-id="" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-pl-canal-sport-555.png" group-title="SPORTS",CANAL+ SPORT PL FHD
+http://192.168.1.30:6878/ace/getstream?id=cc7b8c39f70aa342248d02c8ab55bafdb4116ed7
 #EXTINF:-1 tvg-id="" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-canal-sport-2-707.png" group-title="SPORTS",CANAL+ SPORT 2 PL FHD
 http://192.168.1.30:6878/ace/getstream?id=6390b1ab967a25777ea2dde1d41b7400cc0601d3
 #EXTINF:-1 tvg-id="" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-canal-sport-3-1883.png" group-title="SPORTS",CANAL+ SPORT 3 PL FHD
@@ -694,8 +579,12 @@ http://192.168.1.30:6878/ace/getstream?id=da034cda9b7523fba3846875813fdc339462d5
 http://192.168.1.30:6878/ace/getstream?id=aa0fc8b724b2fde0a17850e762ac072c8bb3125c
 #EXTINF:-1 tvg-logo="https://kgtv.vn/wp-content/uploads/2021/11/kg1.png" group-title="F1_4K_VIETNAM",KIEN GIANG TV1
 http://192.168.1.30:6878/ace/getstream?id=1a3ecd76566adeebad0d605f6ae3889a6efc0cb3
+#EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 1 FHD 50FPS
+http://192.168.1.30:6878/ace/getstream?id=8442b5c7c99e5af57c2c40c1e28153072968988a
 #EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 2 FHD 50FPS
 http://192.168.1.30:6878/ace/getstream?id=e38b33c56332de27ff25df223cdf488b1ec6051f
+#EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 3 FHD 50FPS
+http://192.168.1.30:6878/ace/getstream?id=350b2044f1c9e87e18d8fbda1bcc456c22cf9296
 #EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 4 FHD 50FPS
 http://192.168.1.30:6878/ace/getstream?id=016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc
 #EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 5 FHD 50FPS
