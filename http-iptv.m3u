@@ -77,8 +77,6 @@ https://dethich.pw/vtv10/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="onsportsplus" group-title="VTVcab",ON Sports+ (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
-#EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://i.imgur.com/BGF2I58.png",ON Golf (1080p)
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 #EXTINF:-1 tvg-id="onviedramas" group-title="VTVcab" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie Dramas (1080p)
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="VTVcab" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giai Tri (1080i)
@@ -209,12 +207,6 @@ https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
 #EXTINF:-1 tvg-id="ninhbinh" group-title="Địa Phương" tvg-logo="https://i.imgur.com/qHQTwJ9.png" tv-logo="https://i.imgur.com/qHQTwJ9.png",NBTV - TH NINH BÌNH HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
-#EXTINF:-1 tvg-id="nghean" group-title="Địa Phương" tvg-logo="https://i.postimg.cc/34pk2LsV/Logo-natv-2026.png",Nghệ An TV (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
-#EXTINF:-1 tvg-id="nghean" group-title="Địa Phương" tvg-logo="https://i.postimg.cc/34pk2LsV/Logo-natv-2026.png" tv-logo="https://i.postimg.cc/34pk2LsV/Logo-natv-2026.png",NATV - TH NGHỆ AN HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8
 #EXTINF:-1 tvg-id="quangtri" group-title="Địa Phương" tvg-logo="https://i.imgur.com/6qOelwt.png" tv-logo="https://i.imgur.com/6qOelwt.png",QTTV - TH QUẢNG TRỊ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8
@@ -307,18 +299,15 @@ https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
 #EXTINF:-1 tvg-id="cantho1" group-title="Địa Phương",Cần Thơ TV1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live.canthotv.vn/live/tv/chunklist.m3u8
-#EXTINF:-1 tvg-id="cantho3" group-title="Địa Phương",Cần Thơ TV3 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="camau" group-title="Địa Phương" tvg-logo="https://i.imgur.com/ZKV1ok2.png",Cà Mau TV (720p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-www.bluestacks.com/bs-images/6afe0936c9d1e5e57d9fb72490019092.png",✍ Kham Pha 22/12--23/12
 http://192.168.1.30:6878/ace/getstream?id=01ca28470d6b820ed715f83e0621be9b8586e8d2
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",18h30 Konyaspor---Ümranıyespor 1 SPORTDIGITAL FHD
-http://192.168.1.30:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",18h30 Konyaspor---Ümranıyespor 2 A SPOR FHD
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",20h30 Kasımpaşa---Malatya YS 1 A SPOR FHD
 http://192.168.1.30:6878/ace/getstream?id=b2de6896bde31180ac213fce395c437fa3b2a892
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",22h00 Adana 1954---Amed SK 1 SPORTDIGITAL FHD
+http://192.168.1.30:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-game-russia.png",3h00 Inter Milan---Lazio 1 MATCH TV FHD
 http://192.168.1.30:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/match-tv-football-1-russia.png",3h00 Inter Milan---Lazio 2 MATCH 1 FHD
