@@ -307,17 +307,14 @@ https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
 #EXTINF:-1 tvg-id="cantho1" group-title="Địa Phương",Cần Thơ TV1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live.canthotv.vn/live/tv/chunklist.m3u8
-#EXTINF:-1 tvg-id="cantho3" group-title="Địa Phương",Cần Thơ TV3 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="camau" group-title="Địa Phương" tvg-logo="https://i.imgur.com/ZKV1ok2.png",Cà Mau TV (720p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-www.bluestacks.com/bs-images/6afe0936c9d1e5e57d9fb72490019092.png",✍ Kham Pha 23/12--24/12
 http://192.168.1.30:6878/ace/getstream?id=01ca28470d6b820ed715f83e0621be9b8586e8d2
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",17h00 Bandırmaspor---Gençlerbirliği 1 SPORTDIGITAL FHD
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",19h00 Sivasspor---Samsunspor 1 SPORTDIGITAL FHD
 http://192.168.1.30:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",17h00 Bandırmaspor---Gençlerbirliği 2 A SPOR FHD
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",19h00 Sivasspor---Samsunspor 2 A SPOR FHD
 http://192.168.1.30:6878/ace/getstream?id=b2de6896bde31180ac213fce395c437fa3b2a892
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ht-spor.png",20h00 BB Erzurumspor---Antalyaspor 1 HT SPOR FHD
 http://192.168.1.30:6878/ace/getstream?id=8cbc6863e3072ab4fca0f26b076fdc046b3c683d
