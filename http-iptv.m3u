@@ -3,6 +3,9 @@
 https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
 #EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://i.postimg.cc/F1nZ7403/VTV1.png",VTV1 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv1/index.m3u8
+#EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://i.postimg.cc/F1nZ7403/VTV1.png",VTV1 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://i.postimg.cc/t15dyQX4/VTV2.png" tv-logo="https://i.postimg.cc/t15dyQX4/VTV2.png",VTV2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -10,33 +13,66 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
 #EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://i.postimg.cc/t15dyQX4/VTV2.png",VTV2 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
+#EXTINF:-1 tvg-id="vtv2hd" group-title="VTV" tvg-logo="https://i.postimg.cc/t15dyQX4/VTV2.png",VTV2 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv2/index.m3u8
 #EXTINF:-1 tvg-id="vtv3hd" group-title="VTV" tvg-logo="https://i.postimg.cc/7bc3qNyC/VTV3.png",VTV3 (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
 #EXTINF:-1 tvg-id="vtv3hd" group-title="VTV" tvg-logo="https://i.postimg.cc/7bc3qNyC/VTV3.png" tv-logo="https://i.postimg.cc/7bc3qNyC/VTV3.png",VTV3 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8
+#EXTINF:-1 tvg-id="vtv3hd" group-title="VTV" tvg-logo="https://i.postimg.cc/7bc3qNyC/VTV3.png",VTV3 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv3/index.m3u8
+#EXTINF:-1 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://i.postimg.cc/8jGLm7cp/VTV4.png",VTV4 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv4/index.m3u8
 #EXTINF:-1 tvg-id="vtv4hd" group-title="VTV" tvg-logo="https://i.postimg.cc/8jGLm7cp/VTV4.png",VTV4 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+#EXTINF:-1 tvg-id="vtv5hd" group-title="VTV" tvg-logo="https://i.postimg.cc/xJ8m2Xxt/VTV5.png",VTV5 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv5/index.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtnbhd" group-title="VTV",VTV5 Tay Nam Bo HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv5tnb/index.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtnhd" group-title="VTV",VTV5 Tay Nguyen HD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+http://dethich.pw/vtv5tn/index.m3u8
 #EXTINF:-1 tvg-id="vtv5hdtnbhd" group-title="VTV" tvg-logo="https://i.postimg.cc/CnffRWV7/VTV5-TNB.png" tv-logo="https://i.postimg.cc/CnffRWV7/VTV5-TNB.png",VTV5 TÂY NAM BỘ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
 #EXTINF:-1 tvg-id="vtv5hdtnhd" group-title="VTV" tvg-logo="https://i.postimg.cc/PPYwTsyr/VTV5-TN.png" tv-logo="https://i.postimg.cc/PPYwTsyr/VTV5-TN.png",VTV5 TÂY NGUYÊN HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
+#EXTINF:-1 tvg-id="vtv6hd" group-title="VTV" tvg-logo="https://i.postimg.cc/tYQsrvj2/VTV6.png",VTV6 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv6/index.m3u8
 #EXTINF:-1 tvg-id="vtv6hd" group-title="VTV" tvg-logo="https://i.postimg.cc/tYQsrvj2/VTV6.png" tv-logo="https://i.postimg.cc/tYQsrvj2/VTV6.png",VTV6 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
 #EXTINF:-1 tvg-id="vtv7hd" group-title="VTV" tvg-logo="https://i.postimg.cc/xXgq10zj/VTV7.png",VTV7 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv7/index.m3u8
+#EXTINF:-1 tvg-id="vtv7hd" group-title="VTV" tvg-logo="https://i.postimg.cc/xXgq10zj/VTV7.png",VTV7 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+#EXTINF:-1 tvg-id="vtv8hd" group-title="VTV" tvg-logo="https://i.postimg.cc/y3F84BKC/VTV8.png",VTV8 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv8/index.m3u8
 #EXTINF:-1 tvg-id="vtv8hd" group-title="VTV" tvg-logo="https://i.postimg.cc/y3F84BKC/VTV8.png",VTV8 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
 #EXTINF:-1 tvg-id="vtv9hd" group-title="VTV" tvg-logo="https://i.postimg.cc/SnQN5wtB/VTV9.png",VTV9 HD (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv9/index.m3u8
+#EXTINF:-1 tvg-id="vtv9hd" group-title="VTV" tvg-logo="https://i.postimg.cc/SnQN5wtB/VTV9.png",VTV9 HD (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+#EXTINF:-1 tvg-id="vtv10hd" group-title="VTV" tvg-logo="https://i.postimg.cc/tnH9zfxF/VTV10.png",VTV10 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/vtv10/index.m3u8
 #EXTINF:-1 tvg-id="onsports" group-title="VTVcab",ON Sports HD (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="onsportsplus" group-title="VTVcab",ON Sports+ (720p)
@@ -47,12 +83,42 @@ https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="VTVcab" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giai Tri (1080i)
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
+#EXTINF:-1 tvg-id="htv1" group-title="HTV" tvg-logo="https://i.imgur.com/KEMSBD3.png",HTV1 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htv1/index.m3u8
+#EXTINF:-1 tvg-id="htv2" group-title="HTV" tvg-logo="https://i.imgur.com/2npoF3Q.png",HTV2 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htv2/index.m3u8
+#EXTINF:-1 tvg-id="htv3" group-title="HTV" tvg-logo="https://i.imgur.com/TCoIsVF.png",HTV3 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htv3/index.m3u8
+#EXTINF:-1 tvg-id="htv4" group-title="HTV" tvg-logo="https://i.imgur.com/BcCA0x2.png",HTV4 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htv4/index.m3u8
 #EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV7 (1080p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV7 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htv7/index.m3u8
+#EXTINF:-1 tvg-id="htv9hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png",HTV9 (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htv9/index.m3u8
 #EXTINF:-1 tvg-id="htv9hd" group-title="HTV" tvg-logo="https://i.imgur.com/6GSN524.png" tv-logo="https://i.imgur.com/6GSN524.png",HTV9 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv/playlist.m3u8
+#EXTINF:-1 tvg-id="htvcgiadinh" group-title="HTV" tvg-logo="https://i.imgur.com/Al6xJme.png",HTVC Family (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htvcgiadinh/index.m3u8
+#EXTINF:-1 tvg-id="htvcphim" group-title="HTV" tvg-logo="https://i.imgur.com/P0wqvmu.png",HTVC Movies (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 tvg-id="htvcphunu" group-title="HTV" tvg-logo="https://i.imgur.com/FxzpvHI.png",HTVC Women (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htvcphunu/index.m3u8
+#EXTINF:-1 tvg-id="htvthethao" group-title="HTV" tvg-logo="https://i.imgur.com/ikaiET3.png",HTV Sports (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dethich.pw/htvthethao/index.m3u8
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://i.imgur.com/iMDjKF9.png",SCTV2 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
@@ -241,20 +307,21 @@ https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
 #EXTINF:-1 tvg-id="cantho1" group-title="Địa Phương",Cần Thơ TV1 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live.canthotv.vn/live/tv/chunklist.m3u8
-#EXTINF:-1 tvg-id="cantho3" group-title="Địa Phương",Cần Thơ TV3 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="camau" group-title="Địa Phương" tvg-logo="https://i.imgur.com/ZKV1ok2.png",Cà Mau TV (720p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-www.bluestacks.com/bs-images/6afe0936c9d1e5e57d9fb72490019092.png",✍ Kham Pha 24/12--25/12
 http://192.168.1.30:6878/ace/getstream?id=01ca28470d6b820ed715f83e0621be9b8586e8d2
-#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",17h00 Gaziantep FK---Balıkesirspor 1 A SPOR FHD
-http://192.168.1.30:6878/ace/getstream?id=b2de6896bde31180ac213fce395c437fa3b2a892
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/ht-spor.png",21h00 Göztepe---Çorum Belediyespor 1 HT SPOR FHD
 http://192.168.1.30:6878/ace/getstream?id=8cbc6863e3072ab4fca0f26b076fdc046b3c683d
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png",23h00 Trabzonspor---Sebat Gençlikspor 1 PIMPLETV 5 FHD 50FPS
+http://192.168.1.30:6878/ace/getstream?id=016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc
 #EXTINF:-1 group-title="LIVE" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-sportdigital-167.png",23h00 Trabzonspor---Sebat Gençlikspor 2 SPORTDIGITAL FHD
 http://192.168.1.30:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/a-sport-turkey.png",23h00 Trabzonspor---Sebat Gençlikspor 3 A SPOR FHD
+http://192.168.1.30:6878/ace/getstream?id=b2de6896bde31180ac213fce395c437fa3b2a892
+#EXTINF:-1 group-title="LIVE" tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png",0h30 Beşiktaş---Eskişehirspor 1 PIMPLETV 5 FHD 50FPS
+http://192.168.1.30:6878/ace/getstream?id=8442b5c7c99e5af57c2c40c1e28153072968988a
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-football-91.png" group-title="SPORTS",SKY SPORT FOOTBALL FHD
 http://192.168.1.30:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d
 #EXTINF:-1 tvg-id="" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sky-sports-main-event-663.png" group-title="SPORTS",SKY SPORT MAIN EVENT FHD
@@ -513,14 +580,10 @@ http://192.168.1.30:6878/ace/getstream?id=da034cda9b7523fba3846875813fdc339462d5
 http://192.168.1.30:6878/ace/getstream?id=aa0fc8b724b2fde0a17850e762ac072c8bb3125c
 #EXTINF:-1 tvg-logo="https://kgtv.vn/wp-content/uploads/2021/11/kg1.png" group-title="F1_4K_VIETNAM",KIEN GIANG TV1
 http://192.168.1.30:6878/ace/getstream?id=1a3ecd76566adeebad0d605f6ae3889a6efc0cb3
-#EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 1 FHD 50FPS
-http://192.168.1.30:6878/ace/getstream?id=8442b5c7c99e5af57c2c40c1e28153072968988a
 #EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 2 FHD 50FPS
 http://192.168.1.30:6878/ace/getstream?id=e38b33c56332de27ff25df223cdf488b1ec6051f
 #EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 3 FHD 50FPS
 http://192.168.1.30:6878/ace/getstream?id=350b2044f1c9e87e18d8fbda1bcc456c22cf9296
-#EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 4 FHD 50FPS
-http://192.168.1.30:6878/ace/getstream?id=016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc
 #EXTINF:-1 tvg-logo="https://www.pimpletv.ru/wp-content/uploads/img/snippet_pimple_tv.png" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",PIMPLETV 5 FHD 50FPS
 http://192.168.1.30:6878/ace/getstream?id=aca05dc506242324c1727525d0535ceda24f8dea
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/dxar7KLsrg8/hqdefault.jpg" group-title="LIVE KHI CÓ BÓNG ĐÁ 50FPS",ACETOP 1 HD 50FPS
